@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build output (regenerate with `npm run build`)
+dist/
+
+# Local npm cache workaround (machine-specific, not project)
+.npm-cache/
+
+# ---- Secrets & login state — DO NOT COMMIT ----
+# Actual gateway config (may contain GATEWAY_TOKEN)
+.env
+.env.local
+.env.*.local
+# Persistent Chrome profile — holds the shared service account's login cookies
+.profile/
+.profile
+# Storage-state snapshot — plaintext cookies/localStorage (cross-OS mode)
+auth.json
+auth-*.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Playwright artifacts (none expected in-repo, but just in case)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Misc
+.cache/
+tmp/

@@ -1,0 +1,44 @@
+{
+  "name": "dept-web-search-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Department shared web-search MCP gateway. Reuses a logged-in browser session (shared service account) so intranet/SSO logins are handled once. Consumable by Chatbox, OpenCode (local/server/vscode-remote), Claude Code and any MCP client.",
+  "license": "MIT",
+  "author": "Sheng Yang <styang@fastmail.com>",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "web-search",
+    "playwright",
+    "chrome-cdp",
+    "chatbox",
+    "opencode",
+    "claude-code"
+  ],
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "login": "tsx src/login.ts",
+    "start": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start:prod": "node --env-file=.env dist/server.js",
+    "install:browser": "npx -y playwright@latest install chromium"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/express": "^2.0.0",
+    "@modelcontextprotocol/node": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "playwright-core": "^1.49.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.0.0",
+    "@types/express": "^4.17.21",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
